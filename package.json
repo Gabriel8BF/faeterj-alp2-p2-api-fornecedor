@@ -1,0 +1,34 @@
+{
+  "name": "faeterj-alp2-p2-api-fornecedor",
+  "version": "1.0.0",
+  "description": "API RESTful para gerenciamento de fornecedores utilizando Express e SQLite3.",
+  "keywords": [
+    "express",
+    "sqlite3",
+    "restful-api",
+    "backend",
+    "faeterj",
+    "alp2",
+    "mvc",
+    "esmodules"
+  ],
+  "homepage": "https://github.com/Gabriel8BF/faeterj-alp2-p2-api-fornecedor#readme",
+  "bugs": {
+    "url": "https://github.com/Gabriel8BF/faeterj-alp2-p2-api-fornecedor/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gabriel8BF/faeterj-alp2-p2-api-fornecedor.git"
+  },
+  "license": "ISC",
+  "author": "Gabriel Barros Freitas",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  }
+}
